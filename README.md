@@ -7,3 +7,4 @@ BULK20 needs at least 10 items.
 TAKE5 takes 5 off.
 WELCOME10 takes 10% off.
 Codes are case-insensitive.
+Totals are in cents.
