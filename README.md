@@ -9,3 +9,4 @@ WELCOME10 takes 10% off.
 Codes are case-insensitive.
 Totals are in cents.
 Rounding: per line.
+Discounts apply per order.
