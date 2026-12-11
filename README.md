@@ -4,3 +4,4 @@ A small test project for trying Veridu reviews on pull requests.
 
 Discount codes: WELCOME10, TAKE5, BULK20.
 BULK20 needs at least 10 items.
+TAKE5 takes 5 off.
