@@ -10,3 +10,4 @@ Codes are case-insensitive.
 Totals are in cents.
 Rounding: per line.
 Discounts apply per order.
+Experiment line.
